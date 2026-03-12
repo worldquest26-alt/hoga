@@ -1,0 +1,360 @@
+/* BASE */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family:Poppins, sans-serif;
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(12px);
+border-bottom:1px solid #00fff7;
+z-index:1000;
+}
+.logo{
+width:100px;
+}
+nav a{
+color:#00fff7;
+margin-left:20px;
+font-family:Orbitron;
+text-decoration:none;
+transition:0.3s;
+}
+nav a:hover{
+text-shadow:0 0 15px #00fff7;
+}
+
+/* HERO */
+.hero{
+position:relative;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+.hero-video{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+}
+.hero-overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+}
+.hero-content{
+position:relative;
+}
+.hero-content h1{
+font-family:Orbitron;
+font-size:70px;
+color:#00fff7;
+text-shadow:0 0 20px #00fff7;
+letter-spacing:2px;
+}
+.hero-content p{
+margin-top:15px;
+color:#fff;
+font-weight:500;
+}
+.hero-buttons a{
+display:inline-block;
+margin:15px 10px;
+padding:12px 30px;
+border-radius:25px;
+text-decoration:none;
+font-family:Orbitron;
+transition:0.3s;
+}
+.btn{
+background:#ff3c00;
+color:white;
+}
+.btn:hover{
+box-shadow:0 0 15px #ff3c00;
+transform:scale(1.05);
+}
+.btn-outline{
+border:1px solid #00fff7;
+color:#00fff7;
+}
+.btn-outline:hover{
+box-shadow:0 0 15px #00fff7;
+transform:scale(1.05);
+}
+
+/* MENU */
+.menu{
+padding:50px 20px;
+}
+.menu h2{
+text-align:center;
+margin-bottom:30px;
+letter-spacing:2px;
+}
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+.menu-card{
+background:#0f0f0f;
+border:1px solid #00fff7;
+padding:10px;
+transition:0.3s;
+}
+.menu-card:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px #00fff7;
+}
+.menu-card img{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:5px;
+}
+.menu-card h3{
+margin:10px 0;
+}
+.menu-card p{
+color:#ff3c00;
+}
+
+/* GRILL FLAME */
+.grill{
+position:relative;
+height:350px;
+background:url('images/grill.jpg');
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:#ff3c00;
+}
+.grill h2{
+font-family:Orbitron;
+font-size:40px;
+text-shadow:0 0 15px #ff3c00;
+}
+.grill p{
+margin-top:10px;
+text-shadow:0 0 10px #ff3c00;
+}
+
+/* REVIEWS */
+.reviews{
+padding:40px 20px;
+text-align:center;
+}
+.review-grid{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+justify-content:center;
+}
+.review{
+background:#0f0f0f;
+border:1px solid #ff3c00;
+padding:20px;
+border-radius:5px;
+width:220px;
+transition:0.3s;
+}
+.review:hover{
+box-shadow:0 0 20px #ff3c00;
+}
+
+/* RESERVE */
+.reserve{
+padding:40px 20px;
+text-align:center;
+}
+.reserve input{
+display:block;
+margin:10px auto;
+padding:10px;
+width:200px;
+background:#0f0f0f;
+border:1px solid #00fff7;
+color:white;
+}
+.reserve button{
+margin-top:10px;
+padding:12px 30px;
+background:#ff3c00;
+border:none;
+color:white;
+font-family:Orbitron;
+transition:0.3s;
+}
+.reserve button:hover{
+box-shadow:0 0 15px #ff3c00;
+transform:scale(1.05);
+}
+
+/* FOOTER */
+footer{
+padding:20px;
+text-align:center;
+border-top:1px solid #00fff7;
+margin-top:20px;
+}
+/* MAP SECTION */
+
+.map-section{
+padding:40px 20px;
+text-align:center;
+}
+
+.map-section h2{
+font-family:Orbitron;
+letter-spacing:2px;
+margin-bottom:20px;
+color:#00fff7;
+text-shadow:0 0 10px #00fff7;
+}
+
+/* ABOUT SECTION */
+
+.about{
+padding:40px 20px;
+}
+
+.about-container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+align-items:center;
+}
+
+.about-text h2{
+font-family:Orbitron;
+color:#00fff7;
+letter-spacing:2px;
+text-shadow:0 0 12px #00fff7;
+margin-bottom:10px;
+}
+
+.about-text p{
+color:#ccc;
+line-height:1.6;
+margin-bottom:10px;
+}
+
+.about-image img{
+width:100%;
+border:1px solid #00fff7;
+box-shadow:0 0 15px #00fff7;
+}
+/* MENU IMAGE SECTION */
+
+.menu-image-section{
+padding:40px 20px;
+text-align:center;
+}
+
+.menu-image-section h2{
+font-family:Orbitron;
+color:#00fff7;
+letter-spacing:2px;
+text-shadow:0 0 12px #00fff7;
+margin-bottom:20px;
+}
+
+.menu-image-container{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:20px;
+}
+
+.menu-image{
+width:90%;
+max-width:600px;
+border:1px solid #00fff7;
+box-shadow:0 0 20px #00fff7;
+}
+
+.download-menu{
+background:#ff3c00;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+font-family:Orbitron;
+transition:0.3s;
+}
+
+.download-menu:hover{
+box-shadow:0 0 15px #ff3c00;
+transform:scale(1.05);
+}
+/* FLOATING BUTTONS */
+
+.floating-buttons{
+position:fixed;
+right:20px;
+bottom:20px;
+display:flex;
+flex-direction:column;
+gap:10px;
+z-index:999;
+}
+
+.float-btn{
+text-decoration:none;
+font-family:Orbitron;
+padding:12px 18px;
+border-radius:30px;
+color:white;
+font-size:14px;
+transition:0.3s;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+/* CALL BUTTON */
+
+.call-btn{
+background:#00fff7;
+color:#000;
+box-shadow:0 0 15px #00fff7;
+}
+
+.call-btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 25px #00fff7;
+}
+
+/* RESERVE BUTTON */
+
+.reserve-btn{
+background:#ff3c00;
+box-shadow:0 0 15px #ff3c00;
+}
+
+.reserve-btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 25px #ff3c00;
+}
